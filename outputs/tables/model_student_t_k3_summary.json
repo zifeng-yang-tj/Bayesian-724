@@ -1,0 +1,64 @@
+{
+  "model_name": "model_student_t",
+  "k": 3,
+  "n_draws": 3000,
+  "ordering_reference": "cluster intercept",
+  "mean_log_likelihood": -2385.0706025277545,
+  "cluster_size_mean": [
+    110.30866666666667,
+    11.969333333333333,
+    319.722
+  ],
+  "predictive_error": {
+    "rmse": 38.166169942443055,
+    "mae": 29.77212267618559
+  },
+  "pi_0_summary": {
+    "mean": 0.2507120590247907,
+    "std": 0.039951210020596886,
+    "q025": 0.17415722929169425,
+    "median": 0.24988314056188188,
+    "q975": 0.3316650614269018,
+    "ess": 313.1196745640048
+  },
+  "response_by_cluster": [
+    {
+      "cluster": 0,
+      "mean_response": 76.06666666666666,
+      "std_response": 25.218803692909237,
+      "median_response": 71.0,
+      "n": 135
+    },
+    {
+      "cluster": 1,
+      "mean_response": 142.63636363636363,
+      "std_response": 10.490688511939789,
+      "median_response": 143.0,
+      "n": 11
+    },
+    {
+      "cluster": 2,
+      "mean_response": 187.17905405405406,
+      "std_response": 68.61875787757656,
+      "median_response": 183.5,
+      "n": 296
+    }
+  ],
+  "clinically_important_features_used": [
+    "bmi",
+    "bp",
+    "s5"
+  ],
+  "key_feature_profile_file": "model_student_t_k3_key_feature_profile.csv",
+  "high_risk_cluster_by_mean_response": 2,
+  "prior_structure": "hierarchical_beta_with_student_t_errors",
+  "nu_summary": {
+    "mean": 30.970753189631612,
+    "std": 15.56762107316381,
+    "q025": 10.319567958521063,
+    "median": 27.55292215734446,
+    "q975": 65.07040894322104,
+    "ess": 14.865571877667712
+  },
+  "nu_acceptance_rate": 0.4954
+}

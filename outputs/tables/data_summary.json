@@ -1,0 +1,19 @@
+{
+  "data_source": "sklearn.datasets.load_diabetes(as_frame=True)",
+  "n_rows": 442,
+  "n_columns": 11,
+  "feature_count": 10,
+  "missing_values": 0,
+  "duplicates_total": 0,
+  "response_mean": 152.13348416289594,
+  "response_std": 77.09300453299109,
+  "predictors_already_standardized_in_source": true,
+  "clinically_important_features": [
+    "bmi",
+    "bp",
+    "s5"
+  ],
+  "drop_duplicates": false,
+  "removed_duplicates": 0,
+  "restandardized_for_modeling": false
+}

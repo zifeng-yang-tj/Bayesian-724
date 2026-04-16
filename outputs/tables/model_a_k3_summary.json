@@ -1,0 +1,54 @@
+{
+  "model_name": "model_a",
+  "k": 3,
+  "n_draws": 3000,
+  "ordering_reference": "cluster intercept",
+  "mean_log_likelihood": -2564.3073939814512,
+  "cluster_size_mean": [
+    10.043333333333333,
+    10.324333333333334,
+    421.63233333333335
+  ],
+  "predictive_error": {
+    "rmse": 79.10117432189722,
+    "mae": 62.0149606330865
+  },
+  "pi_0_summary": {
+    "mean": 0.024710609917563527,
+    "std": 0.007374364022805812,
+    "q025": 0.01195104109324785,
+    "median": 0.024041613786870634,
+    "q975": 0.040477935214450624,
+    "ess": 2780.3932238038883
+  },
+  "response_by_cluster": [
+    {
+      "cluster": 0,
+      "mean_response": 48.0,
+      "std_response": 1.4142135623730951,
+      "median_response": 48.0,
+      "n": 10
+    },
+    {
+      "cluster": 1,
+      "mean_response": 52.583333333333336,
+      "std_response": 1.164500152881315,
+      "median_response": 52.5,
+      "n": 12
+    },
+    {
+      "cluster": 2,
+      "mean_response": 157.45714285714286,
+      "std_response": 75.39414695557302,
+      "median_response": 144.0,
+      "n": 420
+    }
+  ],
+  "clinically_important_features_used": [
+    "bmi",
+    "bp",
+    "s5"
+  ],
+  "key_feature_profile_file": "model_a_k3_key_feature_profile.csv",
+  "high_risk_cluster_by_mean_response": 2
+}

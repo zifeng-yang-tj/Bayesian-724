@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.mypy_cache/
+.pytest_cache/
+.mplconfig/
+.vscode/
+
+outputs/chains/
+outputs/tables/prepared_diabetes_data.npz
+
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz

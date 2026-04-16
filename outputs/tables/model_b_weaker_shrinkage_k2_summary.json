@@ -1,0 +1,46 @@
+{
+  "model_name": "model_b_weaker_shrinkage",
+  "k": 2,
+  "n_draws": 3000,
+  "ordering_reference": "cluster intercept",
+  "mean_log_likelihood": -2389.2010471289973,
+  "cluster_size_mean": [
+    101.69,
+    340.31
+  ],
+  "predictive_error": {
+    "rmse": 40.571694885841964,
+    "mae": 32.4214482161534
+  },
+  "pi_0_summary": {
+    "mean": 0.2313548145062877,
+    "std": 0.046815819985995634,
+    "q025": 0.14032306925538124,
+    "median": 0.23000525230158192,
+    "q975": 0.32581112227545095,
+    "ess": 171.4316668993385
+  },
+  "response_by_cluster": [
+    {
+      "cluster": 0,
+      "mean_response": 76.72115384615384,
+      "std_response": 22.005055346252497,
+      "median_response": 71.5,
+      "n": 104
+    },
+    {
+      "cluster": 1,
+      "mean_response": 175.33727810650888,
+      "std_response": 73.03711406231429,
+      "median_response": 172.5,
+      "n": 338
+    }
+  ],
+  "clinically_important_features_used": [
+    "bmi",
+    "bp",
+    "s5"
+  ],
+  "key_feature_profile_file": "model_b_weaker_shrinkage_k2_key_feature_profile.csv",
+  "high_risk_cluster_by_mean_response": 1
+}

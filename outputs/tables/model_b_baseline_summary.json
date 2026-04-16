@@ -1,0 +1,54 @@
+{
+  "model_name": "model_b_baseline",
+  "k": 2,
+  "n_draws": 3000,
+  "ordering_reference": "cluster intercept",
+  "mean_log_likelihood": -2389.5850672202528,
+  "cluster_size_mean": [
+    100.969,
+    341.031
+  ],
+  "predictive_error": {
+    "rmse": 40.71801666072972,
+    "mae": 32.548843909146605
+  },
+  "pi_0_summary": {
+    "mean": 0.22990153672757174,
+    "std": 0.0444925374030295,
+    "q025": 0.14407890050039035,
+    "median": 0.22974046064131476,
+    "q975": 0.3218645060232772,
+    "ess": 184.18764628199168
+  },
+  "response_by_cluster": [
+    {
+      "cluster": 0,
+      "mean_response": 76.70873786407768,
+      "std_response": 22.002063658987545,
+      "median_response": 71.0,
+      "n": 103
+    },
+    {
+      "cluster": 1,
+      "mean_response": 175.05014749262537,
+      "std_response": 73.13038828562709,
+      "median_response": 172.0,
+      "n": 339
+    }
+  ],
+  "clinically_important_features_used": [
+    "bmi",
+    "bp",
+    "s5"
+  ],
+  "key_feature_profile_file": "model_b_baseline_k2_key_feature_profile.csv",
+  "high_risk_cluster_by_mean_response": 1,
+  "prior_hyperparameters": {
+    "alpha_dirichlet": 1.0,
+    "sigma_a0": 2.0,
+    "sigma_b0": 2.0,
+    "mu_prior_var": 25.0,
+    "tau_a0": 2.0,
+    "tau_b0": 2.0
+  }
+}
